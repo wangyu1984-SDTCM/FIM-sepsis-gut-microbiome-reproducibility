@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "archive": "方法学报告report(1).zip",
+    "sha256": "6454996da3f78f6b65fbce5228c79daec0694a0ea63ce0f1b77f7805b4769d54",
+    "entry": "方法学报告report/1_seqProcess/1.1_denoise/seqs_process_stat.xls",
+    "entry_sha256": "8bd826efc38aca67b37a491d2e4d5315c7eb8833e29b8c1bea93ee7619ee5280"
+  },
+  "seed": 20262026,
+  "n_boot": 2000,
+  "definition": "conditional percentile CI from fixed held-out participant-level error differences, resampling original analysis units"
+}

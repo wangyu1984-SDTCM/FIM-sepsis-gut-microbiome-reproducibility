@@ -1,0 +1,5 @@
+﻿target,form,detected_left,detected_right,co_detected,eligible_rules,r_all,r_co_detected
+PCT_adjusted_CRP,CLR_rank,24,13,13,20,-0.6682188406729765,-0.5392822955372131
+PCT_adjusted_CRP,rank,24,13,13,20,-0.6303792568006151,-0.1872969360838405
+SOFA,CLR_rank,11,34,11,9,0.6080623116403622,
+SOFA,rank,11,34,11,9,0.5940460443726316,

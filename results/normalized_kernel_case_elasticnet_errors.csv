@@ -1,0 +1,13 @@
+﻿baseline,representation,model,n,scaled_mse_normalized
+crp_only,sqrt,clinical,26,1.1399064115564057
+crp_only,sqrt,B,26,1.2768238756891033
+crp_only,sqrt,BF_add,26,1.1161017093992687
+crp_only,clr,clinical,26,1.1399064115564057
+crp_only,clr,B,26,1.1089347541160404
+crp_only,clr,BF_add,26,1.0531940277870149
+clinical_adjusted,sqrt,clinical,26,1.5279038298068073
+clinical_adjusted,sqrt,B,26,1.5673092510964548
+clinical_adjusted,sqrt,BF_add,26,1.4734734858758523
+clinical_adjusted,clr,clinical,26,1.5279038298068073
+clinical_adjusted,clr,B,26,1.4912063319320426
+clinical_adjusted,clr,BF_add,26,1.4654760259245676

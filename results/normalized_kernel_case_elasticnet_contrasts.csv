@@ -1,0 +1,9 @@
+﻿baseline,representation,model,reference,n,delta_BF_minus_reference_normalized,patients_lower_error
+crp_only,sqrt,BF_add,B,26,-0.16072216628983435,18
+crp_only,sqrt,BF_add,clinical,26,-0.023804702157137078,14
+crp_only,clr,BF_add,B,26,-0.055740726329025145,15
+crp_only,clr,BF_add,clinical,26,-0.08671238376939082,15
+clinical_adjusted,sqrt,BF_add,B,26,-0.09383576522060214,11
+clinical_adjusted,sqrt,BF_add,clinical,26,-0.05443034393095503,12
+clinical_adjusted,clr,BF_add,B,26,-0.025730306007474554,17
+clinical_adjusted,clr,BF_add,clinical,26,-0.06242780388223982,12
